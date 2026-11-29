@@ -7,8 +7,8 @@
   },
   "backToTop": {
     "enabled": true,
-    "position": "br",
-    "shape": "round",
+    "position": "bl",
+    "shape": "square",
     "icon": "caret",
     "bg": "#ff881a",
     "fg": "#ffffff",
