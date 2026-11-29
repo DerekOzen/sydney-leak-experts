@@ -1,0 +1,14 @@
+[
+  {
+    "id": "js-mx1luoeo-6afk5",
+    "name": "Hide duplicate mobile hamburger",
+    "enabled": true,
+    "type": "inline",
+    "code": "(function(){var s=document.createElement('style');s.id='hide-dup-burger';s.textContent='.nifty-header > button[data-nifty-ui][aria-label=\"Menu\"]{display:none !important}';(document.head||document.documentElement).appendChild(s);})();",
+    "placement": "header",
+    "scope": "all",
+    "pages": [],
+    "autoInject": true,
+    "updatedAt": "2026-11-29T08:57:01.686Z"
+  }
+]
