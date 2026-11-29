@@ -1,5 +1,17 @@
 [
   {
+    "id": "js-mx1m8va7-fp53q",
+    "name": "Logo proportional on mobile",
+    "enabled": true,
+    "type": "inline",
+    "code": "(function(){var s=document.createElement('style');s.id='logo-proportional';s.textContent='.hd a.brand{flex:0 1 180px;min-width:110px}.hd img.logo{width:100%!important;height:auto!important;max-width:180px!important;min-height:0!important;aspect-ratio:2172/724;object-fit:contain}';(document.head||document.documentElement).appendChild(s);})();",
+    "placement": "header",
+    "scope": "all",
+    "pages": [],
+    "autoInject": true,
+    "updatedAt": "2026-11-29T09:07:56.226Z"
+  },
+  {
     "id": "js-mx1luoeo-6afk5",
     "name": "Hide duplicate mobile hamburger",
     "enabled": true,
@@ -9,6 +21,6 @@
     "scope": "all",
     "pages": [],
     "autoInject": true,
-    "updatedAt": "2026-11-29T08:57:01.686Z"
+    "updatedAt": "2026-11-29T09:07:56.226Z"
   }
 ]
