@@ -1,0 +1,492 @@
+{
+  "pg-50": {
+    "pageId": "pg-50",
+    "path": "/shower-leak-detection-sydney",
+    "score": 72,
+    "summary": "A well-structured, answer-first shower detection page with a real table and woven links, but it carries FAQ-only schema, a weak meta and title shape, a duplicate-looking closing H2, and several price and capability claims that need client verification.",
+    "suggestedTitle": "Shower Leak Detection Sydney | No Tiles Lifted | SLE",
+    "suggestedMeta": "Shower leak detection in Sydney using thermal imaging and moisture mapping, so no tiles are lifted. $299 inc GST first hour, fixed price agreed first. Call 1300 863 001.",
+    "schemaRecommendation": "Add Service (areaServed Greater Sydney, provider as LocalBusiness or Organization with sameAs) and BreadcrumbList JSON-LD alongside the existing FAQPage. Confirm the FAQPage text mirrors the visible FAQs verbatim. Only add opening hours if the client has confirmed them.",
+    "findings": [
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The page carries only FAQPage schema, with no Service, LocalBusiness/Organization or BreadcrumbList even though a visible breadcrumb (Home / Leak Detection / Shower Leak Detection) exists.",
+        "fix": "Generate page-specific Service and BreadcrumbList JSON-LD (provider linked to Organization with sameAs) and add them to the bulk schema CSV.",
+        "rule": "M1/M2/M24"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states a $299 inc GST first-hour price, a 'fixed price confirmed before work', a 'written report for strata or insurance' and '1-2 hour' timing, none of which can be verified from the page.",
+        "fix": "Flag these for confirmation against the client Fact Register (approved price, report availability, duration) and keep the 'guide pricing only, not a quote' wording.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The claims 'no tiles lifted', 'non-invasive, no demolition' and 'before a single tile is lifted' are absolute capability claims that may not hold for every job.",
+        "fix": "Verify with the client and soften to 'in most cases' if some jobs need a small access opening.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H2 'Related wet-area leaks' links to Bathroom Leak Detection, Ceiling Leak Detection and Water Damage & Mould, and the body covers the ceiling-below stain, which overlaps /ceiling-leak-detection-sydney and /bathroom-leak-detection-sydney. The page also states the $299 price and cost topic that /leak-detection-cost-sydney owns.",
+        "fix": "Keep the cost section short and shower-specific, link to /leak-detection-cost-sydney with its exact anchor, and keep the ceiling and bathroom coverage to a sentence each.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The H2 'Related wet-area leaks' is a block of three bare card links (Bathroom, Ceiling, Water Damage & Mould) with only one-line descriptions, which reads as the banned related-links strip.",
+        "fix": "Remove the strip, or keep only the cards that are already woven into body prose at the relevant point with exact-match anchors.",
+        "rule": "M11/M9"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The final H2 'Shower leaking into the next room?' is a second CTA-style H2 after the FAQs and may duplicate the strata/ceiling theme, and 'Related wet-area leaks' and 'Shower leak detection FAQs' are generic labels.",
+        "fix": "Rewrite as specific question-style headings (e.g. 'Can a shower leak damage the room next door?') or fold the closing H2 into a plain CTA block.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title 'Shower Leak Detection Sydney | Sydney Leak Experts' is about 52 characters and follows the same '{Service} Sydney | Sydney Leak Experts' formula as most sibling pages, giving no differentiator.",
+        "fix": "Vary the pattern with a page-specific benefit such as 'No Tiles Lifted' and use the 'SLE' brand shortening.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 150 characters but opens with the title again, reads as list-like, and ends with 'inc GST first hour' phrasing that is a little clumsy.",
+        "fix": "Rewrite to about 155 characters with the method, the benefit and the call to action, as in the suggested meta.",
+        "rule": "M8"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Several FAQs and sections need to open with a direct 40-60 word answer, and the 'Signs' H3s are short one-line items with no answer-first lead per section.",
+        "fix": "Check that every FAQ answer opens with a self-contained 40-60 word answer, and add a short lead sentence to the signs section.",
+        "rule": "M15"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The visible excerpt shows no licences, insurance, accreditation, named technician or real reviews. It cites AS 3740 only as context.",
+        "fix": "Add the client's verified credentials, a named reviewer or technician byline and real GBP reviews only, sourced from the Fact Register.",
+        "rule": "M16"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "Only 2 images appear on a 1,500-word page, and the excerpt does not show width/height, lazy-loading or a /uploads/ lowercase-hyphen file naming check.",
+        "fix": "Confirm explicit width and height on every image, lazy-load below the fold, and /uploads/ upload-safe file names.",
+        "rule": "M17/M3/M28"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The page contains a few spaced colons in list items such as 'Moisture map the recess :' and the excerpt should be scanned for any em or en dashes.",
+        "fix": "Fix the spacing before colons and confirm no em or en dashes exist in copy, meta, alt text or schema.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-02T13:23:08.033Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-51": {
+    "pageId": "pg-51",
+    "path": "/",
+    "score": 62,
+    "summary": "The home page has strong depth and a clear answer-first structure, but it is missing core schema, has no data table, carries unverified price and trading claims, and its title and H1 compete with the dedicated leak detection hub page.",
+    "suggestedTitle": "Leak Detection Sydney | Wet-Area Specialists | SLE",
+    "suggestedMeta": "Sydney Leak Experts finds hidden leaks in showers, balconies, pools and ceilings with no-dig thermal imaging and clear written findings. Call 1300 863 001.",
+    "schemaRecommendation": "The home page currently carries only FAQPage. Add Organization (with sameAs to the real GBP and social profiles), LocalBusiness or ProfessionalService with areaServed (no street address if it is a service-area business) and WebSite. Confirm the FAQPage mirrors the visible FAQs verbatim. Do not add opening hours unless the client has confirmed them.",
+    "findings": [
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "Only FAQPage schema is detected; there is no Organization, LocalBusiness/ProfessionalService or WebSite markup on the home page.",
+        "fix": "Add page-specific Organization and LocalBusiness JSON-LD with sameAs to real profiles and areaServed for Greater Sydney, and confirm the FAQPage text matches the visible FAQs.",
+        "rule": "M2"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has no real data table, even though it holds guide price ranges and a which-service decision flow in card form.",
+        "fix": "Add a semantic HTML table under the pricing H2 comparing service, guide price range, typical duration and what is included, using only client-approved figures.",
+        "rule": "M14"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states '$299 inc GST first hour' and guide prices such as $299-$550 and $350-$700, which are specific price claims.",
+        "fix": "Verify these figures with the client, show them as guide only and not a quote, and keep them identical across the meta, cards and pricing section.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'6 days a week, Sydney-wide' and 'Usually takes 1-2 hours' are trading and timing claims that may be unverified.",
+        "fix": "Confirm the trading days, coverage area and typical inspection time with the client and record them in the fact register.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The home title and H1 target 'Leak Detection Sydney', which is also the primary term of the /leak-detection-sydney hub ('Leak Detection Services Sydney'), and the home title also carries 'wet-area' terms that service pages may own.",
+        "fix": "Split roles: let the home own the brand and hub term, keep the hub as the commercial services page with a distinct H1, and link from the home to /leak-detection-sydney using its exact anchor. Check live rankings before moving terms.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The home title uses the same 'X | Y | SLE' pattern as several sibling titles and carries the generic 'Wet-Area Specialists', and the brand is abbreviated to 'SLE'.",
+        "fix": "Use a title with the brand spelled out and a distinct benefit, for example 'Sydney Leak Experts | Leak Detection Sydney, No-Dig Specialists'.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H2 'Tell us what you’re seeing' duplicates the H3 'Tell us what you’re seeing' in the process section, and several H2s are generic ('Start with what’s happening', 'A clear price before we start.').",
+        "fix": "Rewrite headings with researched, keyword-bearing questions (for example 'How much does leak detection cost in Sydney?') and remove the duplicate heading text.",
+        "rule": "M10"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Body links to service pages are sparse: the services section has one 'Browse all of our leak detection services' link and two in-prose links, while the cards use 'About this service' with a non-descriptive anchor.",
+        "fix": "Weave exact-match anchors (shower leak detection, balcony leak detection, pool leak detection, ceiling leak detection) into the relevant prose, and replace 'About this service' with descriptive anchors.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No visible licences, insurance, accreditation, relevant standards or real reviews were evident in the excerpt, though the page positions the business as a specialist.",
+        "fix": "Add verified credentials, insurance and real GBP reviews only, with sources confirmed in the client fact register.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The H1 'Leak Detection Sydney. We find the source.' is split across two statements, and the core entity is not defined in one clear sentence near the top.",
+        "fix": "Open with a 40-60 word answer-first definition of what Sydney Leak Experts does, who it serves and how, with the primary keyword verbatim.",
+        "rule": "M15"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page has 12 images, and the excerpt gives no confirmation of explicit width/height or lazy-loading.",
+        "fix": "Confirm every image has width and height attributes, and that below-the-fold images lazy-load.",
+        "rule": "M17"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 150 characters and is dense with a price claim, and it ends with the phone number rather than a clear benefit or call to action.",
+        "fix": "Rewrite it to lead with the outcome (no-dig detection, written findings) and verify the $299 claim before keeping it.",
+        "rule": "M8"
+      }
+    ],
+    "auditedAt": "2026-12-02T13:23:23.709Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-52": {
+    "pageId": "pg-52",
+    "path": "/bathroom-leak-detection-sydney",
+    "score": 78,
+    "summary": "A strong, specific bathroom leak detection page with a real table, answer-first openings and good contextual links, but it carries only FAQPage schema, has a curly-apostrophe H2 and a possible cannibalisation overlap with the shower page, and makes pricing and report claims that need client verification.",
+    "suggestedTitle": "Bathroom Leak Detection Sydney | Non-Invasive | SLE",
+    "suggestedMeta": "Bathroom leak detection in Sydney that tests the floor waste, vanity, toilet and bath one by one to find the true source. From $299 inc GST first hour. Call 1300 863 001.",
+    "schemaRecommendation": "Add Service schema (with provider/areaServed Greater Sydney), BreadcrumbList (the visible breadcrumb shows Home / Leak Detection / Bathroom Leak Detection) and a LocalBusiness or Organization reference with sameAs, alongside the existing FAQPage. Confirm the FAQPage JSON-LD mirrors the visible FAQ questions and answers verbatim.",
+    "findings": [
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The page carries only FAQPage schema, with no Service, BreadcrumbList or Organization/LocalBusiness markup for a money/service page.",
+        "fix": "Add page-specific Service schema (name, description, areaServed Greater Sydney), BreadcrumbList matching the visible breadcrumb, and a provider reference to the Organization with sameAs profiles.",
+        "rule": "M2"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page states a fixed price of $299 inc GST for the first hour, a 'fixed price agreed before any work begins' and a 'written report for strata or insurance', which may not be in the verified Client Fact Register.",
+        "fix": "Verify the $299 price, the fixed-price promise and the written-report claim with the client and confirm they are in the Fact Register before publishing.",
+        "rule": "M21"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'Bathroom Leak Detection Sydney | Sydney Leak Experts' follows the same formula as the shower, balcony, pool, roof, ceiling and wall siblings, so it is near-twin by pattern (likely over 0.80 similar).",
+        "fix": "Break the formula with a page-specific differentiator, such as 'Bathroom Leak Detection Sydney | Non-Invasive | SLE', and check similarity against every sibling title.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The page and /shower-leak-detection-sydney cover overlapping wet-area intent, and the 'Signs' and 'Where do leaks come from' sections could compete for shower-related queries.",
+        "fix": "Keep the page owning 'bathroom leak detection' and the non-shower fixtures, avoid listing shower terms as supporting keywords, and keep the single exact-anchor link to the shower page.",
+        "rule": "M12"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is about 150 characters and ends with the price and phone, but the price claim is unverified and the opening duplicates the H1 wording almost word for word.",
+        "fix": "Rewrite the meta to lead with the benefit (finding the true source before anything is pulled out), keep it to about 155 characters, and include the price only once verified.",
+        "rule": "M8"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The 'Related wet-area leaks' H2 is followed by a card strip (Shower, Ceiling, Wall Leak Detection) that acts as a bare related-links block, although inline links already appear in the body.",
+        "fix": "Either drop the card strip or fold those links into the prose where each topic is discussed, and link to the leak detection cost guide and the reports page with exact-match anchors.",
+        "rule": "M11"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H2 'Damp bathroom, no obvious cause?' at the foot of the page reads like a CTA banner rather than a researched heading, and 'Related wet-area leaks' is generic.",
+        "fix": "Convert the CTA banner to a non-heading element or a descriptive H2, and rename the related-links heading to something specific to this page.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The H2 'How much does bathroom leak detection cost?' answers well but gives no cost factors table and links only to the cost guide, so the pricing section lacks a decision table.",
+        "fix": "Add a short table of what changes the price (number of fixtures, access, the second hour) using only client-verified figures.",
+        "rule": "M14"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The visible excerpt shows no licence numbers, insurance, accreditation, named technician, real reviews or years of experience.",
+        "fix": "Add verified credentials, a named inspector or reviewer, and real GBP reviews, and mark anything the client has not supplied as to verify.",
+        "rule": "M16"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "Headings and body use curly apostrophes ('isn’t'), and the copy needs checking for em and en dashes elsewhere.",
+        "fix": "Scan the full page, meta and schema for em or en dashes and replace any with a hyphen or comma, and normalise punctuation.",
+        "rule": "M26"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page includes 'Book an Inspection' CTAs and states 'We check the whole bathroom across Greater Sydney' with no distinguishing local or experience specifics beyond the process.",
+        "fix": "Add one or two verifiable specifics (typical Sydney building types or common fixture failures from real jobs) to raise information gain.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-02T13:23:39.543Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-53": {
+    "pageId": "pg-53",
+    "path": "/balcony-leak-detection-sydney",
+    "score": 72,
+    "summary": "A strong, well-structured balcony page with a data table, contextual links and answer-first sections, but it is held back by FAQPage-only schema, a stray duplicate H2, a generic title formula shared with siblings, and unverified price and credential claims.",
+    "suggestedTitle": "Balcony Leak Detection Sydney | Terrace Leaks | SLE",
+    "suggestedMeta": "Balcony and terrace leak detection in Sydney. We trace the failed membrane, outlet or door sill without lifting tiles. $299 inc GST first hour. Call 1300 863 001.",
+    "schemaRecommendation": "Add Service schema (name, description, areaServed Greater Sydney, provider linked to the LocalBusiness/Organization by @id, offer only if the $299 price is confirmed) and BreadcrumbList (Home > Leak Detection > Balcony & Terrace Leak Detection). Keep FAQPage but confirm it mirrors the visible FAQs verbatim. Reference the sitewide LocalBusiness/Organization with sameAs if it exists.",
+    "findings": [
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "Only FAQPage schema is present; there is no Service, BreadcrumbList or LocalBusiness/Organization reference for a money page that shows a visible breadcrumb.",
+        "fix": "Add page-specific Service and BreadcrumbList JSON-LD, linked by @id to the sitewide LocalBusiness/Organization, and keep FAQPage matched to the visible FAQs.",
+        "rule": "M1/M2/M24"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The final H2 'Balcony leaking into the room below?' sits after the FAQ H2 and duplicates the 'stain is downstairs' theme from the opening H2, so it reads like a CTA band dressed as a heading and adds no new heading research.",
+        "fix": "Turn the closing block into a non-heading CTA element, or fold it into the opening section, and keep the H2 set to researched topics only.",
+        "rule": "M10/M27"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "There is no H2 or H3 for common balcony questions customers search, such as repair vs replace, who is responsible in strata, or a leak caused by a failed membrane vs tile grout, so the research universe looks partial.",
+        "fix": "Add researched H2/H3 sections (e.g. 'Does a leaking balcony need re-waterproofing?', 'Who pays for a balcony leak in strata?'), each opening with a 40-60 word direct answer.",
+        "rule": "M19/M15"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'Balcony Leak Detection Sydney | Sydney Leak Experts' follows the same '{Surface} Leak Detection Sydney | Sydney Leak Experts' formula as the shower, bathroom, pool, roof, ceiling and wall pages, so the titles are near-twins.",
+        "fix": "Differentiate with the page's own angle, e.g. 'Balcony Leak Detection Sydney | Terrace Leaks | SLE', keeping the primary keyword at the front and under 60 characters.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is about 155 characters and mostly states the price and phone number; the 'with the tiles in place' wording is a claim that needs checking and the price is unverified.",
+        "fix": "Rewrite to lead with the benefit and confirm the $299 inc GST first-hour price with the client before keeping it in the meta.",
+        "rule": "M8/M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts '$299 inc GST first hour', 'fixed price agreed before any work', 'non-invasive, no demolition' and 'upfront pricing' in multiple places, none of which can be verified from the page.",
+        "fix": "Verify with the client that the $299 first-hour price, the fixed-price promise and the non-invasive claim are in the Client Fact Register before publishing.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "No visible licence number, insurance, accreditation, named inspector, real reviews or years of experience appear in the excerpt, even though it is a strata/insurance-facing service.",
+        "fix": "Add a trust block with verified licences, insurance, relevant standards, real GBP reviews and a named technician with credentials, using only facts the client confirms.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The 'Related wet-area leaks' H2 is a card strip of three links (roof, ceiling, strata), which is the bare related-links pattern the rules reject even though the intro sentence links one of them.",
+        "fix": "Drop the H2 strip and weave exact-match anchors into the body prose where the topic is discussed, keeping each target linked once.",
+        "rule": "M11/M9"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The page links to the blog guide and the cost page, but the excerpt shows no body link to the strata leak detection report page or the leak-detection-reports page where the report is mentioned.",
+        "fix": "Link 'written leak detection report' to /leak-detection-reports-sydney with that exact anchor in the report sentence.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The cost section is short and generic on what changes the price, with no table of cost factors, even though it has the decision table for sources.",
+        "fix": "Add a small data table of cost factors (balcony size, access below, strata report, second visit) with no invented figures, under the cost H2.",
+        "rule": "M14/M15"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "low",
+        "issue": "The page's opening paragraph and the strata section overlap with /strata-apartment-leak-detection-sydney and /blog/signs-of-a-balcony-or-terrace-waterproofing-failure, with the 'Signs' H2 mirroring the blog's primary topic.",
+        "fix": "Keep the signs section short and commercial, link to the blog with a descriptive anchor, and keep the primary term 'balcony leak detection' owned by this page only.",
+        "rule": "M12/M7"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "Only two images are present and the excerpt gives no confirmation of width/height, lazy loading or descriptive alt text.",
+        "fix": "Confirm every image has explicit width/height, lazy loading below the fold, a unique /uploads/ file name and alt text describing the balcony inspection.",
+        "rule": "M17/M3"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The body copy uses a colon-led list style ('Map below and above : ...') with odd spacing, and no check for em or en dashes is possible from the excerpt.",
+        "fix": "Tidy the list punctuation and confirm no em or en dashes remain in copy, meta, schema or alt text.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-02T13:23:57.152Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  },
+  "pg-54": {
+    "pageId": "pg-54",
+    "path": "/pool-leak-detection-sydney",
+    "score": 72,
+    "summary": "A well-structured pool leak page with a real comparison table, answer-first sections and a good cost block, but it carries only FAQPage schema, shows no E-E-A-T proof, has a few thin internal links and unverified claims to confirm with the client.",
+    "suggestedTitle": "Pool Leak Detection Sydney | No Draining | SLE",
+    "suggestedMeta": "Pool leak detection in Sydney. We confirm the leak, then pinpoint it in the shell, fittings or pipework without draining. $299 inc GST first hour. Call 1300 863 001.",
+    "schemaRecommendation": "Add Service schema (pool leak detection, areaServed Greater Sydney, provider linked to the LocalBusiness/Organization with sameAs), plus BreadcrumbList matching the visible Home / Leak Detection / Pool Leak Detection trail. Keep FAQPage and confirm it mirrors the visible FAQs verbatim, including the FAQs cut off in the excerpt. Offer pricing in schema only if the client approves it.",
+    "findings": [
+      {
+        "category": "schema",
+        "severity": "high",
+        "issue": "The page carries only FAQPage schema, with no Service, LocalBusiness/Organization or BreadcrumbList, despite a visible breadcrumb trail.",
+        "fix": "Add page-specific Service schema (areaServed Greater Sydney, linked to the business entity) and BreadcrumbList, and confirm the FAQPage text matches the visible FAQs exactly.",
+        "rule": "M2"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "No visible licences, accreditation numbers, insurance, named technician or real reviews appear in the content, so there is little Experience/Expertise/Trust proof on a money page.",
+        "fix": "Add only verified credentials, insurance, a guarantee or report sample, and real GBP review quotes, sourced from the client fact register; never invent them.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "Claims such as '$299 inc GST first hour', 'fixed price before any work begins', 'without draining', 'thermal imaging and moisture mapping' and 'written report for strata or insurance' are asserted as fact.",
+        "fix": "Verify each with the client against the fact register before publishing: the price, the fixed-price promise, and the equipment and method claims.",
+        "rule": "M21"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The 'Other wet-area leaks we trace' block is a card strip of three links (Balcony, Roof, Water Damage & Mould) that are only partly woven into prose, and the exact-match anchors are not used in the body. The page does not link to its sibling pool-adjacent pages or to a pool-relevant guide.",
+        "fix": "Weave exact-match anchors (e.g. 'balcony leak detection', 'roof leak detection', 'thermal imaging leak detection') into the sentences where those topics come up, keeping the cost link to the cost page, and add a contextual link to the leak detection report page where the written report is mentioned.",
+        "rule": "M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The cost section targets 'how much does pool leak detection cost' and links to /leak-detection-cost-sydney; the sibling blog 'what-does-leak-detection-cost-in-sydney' and the cost page also cover pricing, so the cost intent is shared.",
+        "fix": "Keep pool-specific pricing here and leave general pricing to the cost page, making sure no sibling carries 'pool leak detection' in its title or supporting keywords.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The title 'Pool Leak Detection Sydney | Sydney Leak Experts' follows the same formula as ten-plus sibling titles ('X Leak Detection Sydney | Sydney Leak Experts') and misses a differentiator.",
+        "fix": "Vary the title with this page's own angle (e.g. 'No Draining') and the brand abbreviation, keeping the primary keyword at the front and the length at 60 characters or less.",
+        "rule": "M7"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Some H3s ('Air in the system', 'Chemistry swings') are thin symptom labels, and the FAQ questions are not shown as H3s, so the question-style heading set may be shallow for the full pool question universe (cost of repair, who fixes it, how long it takes, insurance).",
+        "fix": "Add H2/H3 questions from live research (e.g. 'Who fixes a pool leak once it is found?', 'How long does pool leak detection take?') and make the FAQ questions real H3s.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The cost section's data block is a feature list rather than a cost-factors table, and the only real table is the evaporation-vs-leak check, so there is no table for pool type or leak location against what detection involves.",
+        "fix": "Add a decision table by leak source (shell, fittings, pipework, surrounds) showing the method used and what repair trade is needed, with real figures only.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The opening defines the service well, but some sections (e.g. 'What causes a pool leak?') open with a short intro and a list instead of a direct 40-60 word answer.",
+        "fix": "Open each H2 with a self-contained 40-60 word answer naming the likely causes and how location decides the repair.",
+        "rule": "M15"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta description is about 153 characters and the price is a strong hook, but it repeats the title wording and does not name the coverage area or the report.",
+        "fix": "Tighten it to 150-160 characters, add a differentiator such as a written report, and keep the phone CTA.",
+        "rule": "M8"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "Only 2 images appear on a 1,379-word page, and they could lack explicit width/height or descriptive alt text.",
+        "fix": "Confirm explicit width/height, lazy-loading below the fold and descriptive /uploads/ file names; add a real job or equipment photo if verified.",
+        "rule": "M17"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The bodyExcerpt shows no em or en dashes, but the FAQ text was truncated and cannot be fully checked.",
+        "fix": "Scan the full FAQ, schema and alt text for em or en dashes and replace them with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-02T13:24:14.097Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  }
+}
